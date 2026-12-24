@@ -160,21 +160,16 @@ def squares(x, y, s):
 
 
 def midnight():
-    s = 72
     men = [("q", 3, 7), ("r", 0, 7), ("n", 5, 5), ("b", 2, 4)]  # the four projects on the site's board
-    board = (f'<g transform="translate(610 104) scale(.52)"><rect x="-14" y="16" width="606" height="596" rx="8" fill="{N950}" opacity=".45"/>{frag("board")}'
-             + squares(12, 12, s) + "".join(piece(c, 12 + f * s + 1, 12 + r * s - 1, 70) for c, f, r in men) + "</g>")
-    body = f"""{glow(820, 230, 520, 360, .8)}
-<g transform="translate(806 -262) scale(.62)"><use href="#sc-shelf"/></g>
-<image class="breathe" href="{mero("peek")}" x="690" y="16" width="146" height="98"/>
+    board = (f'<g transform="translate(392 130) scale(.35)"><rect x="-16" y="18" width="606" height="596" rx="8" fill="{N950}" opacity=".45"/>{frag("board")}'
+             + squares(12, 12, 72) + "".join(piece(c, 12 + f * 72 + 1, 12 + r * 72 - 1, 70) for c, f, r in men) + "</g>")
+    body = f"""{glow(440, 220, 400, 270)}{heading("PORTFOLIO  ·  NEXT.JS + TYPESCRIPT", "The Midnight Study", "a lamp-lit room you scroll through")}
+<g transform="translate(-54 -66) scale(.42)"><use href="#sc-shelf"/></g>
+<image class="breathe" href="{mero("peek")}" x="443" y="62" width="110" height="74"/>
 {board}
-{text("PORTFOLIO  ·  NEXT.JS + TYPESCRIPT", 56, 104, 14, "mono", AMBER, .12)}
-{text("The Midnight Study", 53, 172, 56, "serif", CREAM, -.02)}
-{text("a lamp-lit room", 92, 228, 44, "italic", MIST4, -.02)}
-{text("you scroll through.", 92, 276, 44, "italic", MIST4, -.02)}
-<g transform="rotate(-2 200 350)">{text("pick a piece, open a project", 230, 356, 24, "hand", CREAM)}</g>
-<path d="M526 340q34 6 62-14m-12-3l13 2-3 13" fill="none" stroke="{CREAM}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>"""
-    save("midnight-study.svg", 1280, 440, "The Midnight Study: a portfolio drawn as a lamp-lit room, with a chessboard of projects, a bookshelf and a cat.", body, LAMP + frag("shelf"), 20)
+<g transform="rotate(-3 310 220)">{text("pick a piece,", 306, 214, 19, "hand", CREAM, 0, "middle")}{text("open a project", 306, 238, 19, "hand", CREAM, 0, "middle")}</g>
+<path d="M286 262q36 24 80 2m-13-3l14 2-5 13" fill="none" stroke="{CREAM}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>"""
+    save("midnight-study.svg", 640, 360, "The Midnight Study: a portfolio drawn as a lamp-lit room, with a chessboard of projects, a bookshelf and a cat.", body, LAMP + frag("shelf"))
 
 
 def window_(x, y, w, h, tag, changed):
@@ -259,22 +254,6 @@ def miniblogs():
     save("miniblogs.svg", 640, 360, "miniblogs: paper birds rise from an ink bottle beside a blog post.", body, LAMP)
 
 
-def osdag():
-    arrows = "".join(f'<path d="M{x} 172v24m-5-7l5 7 5-7" fill="none" stroke="{AMBER}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>' for x in range(78, 580, 44))
-    pier = "".join(f'<path d="M{x} 232h22l4 82h-30z" fill="{CREAM300}" {PEN} stroke-width="2.5"/><path d="M{x + 19} 236l3 74" stroke="{BRASS}" stroke-width="2"/>' for x in (218, 400))
-    ribs = "".join(f'<path d="M{x} 219v14" stroke="{INK}" stroke-width="1.5"/>' for x in range(84, 566, 24))
-    spans = "".join(text(f"span {i}", x, 292, 12, "mono", MIST3, .02, "middle") for i, x in ((1, 150), (2, 320), (3, 490)))
-    body = f"""<circle cx="546" cy="78" r="27" fill="{AMBER}"/><circle cx="557" cy="69" r="23" fill="{N900}"/>{glow(546, 84, 190, 150, .7)}
-<g fill="{CREAM}"><path class="star" d="M470 52l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/><circle class="star b" cx="598" cy="126" r="1.8"/><circle class="star" cx="500" cy="122" r="1.6"/></g>
-{heading("ENGINEERING  ·  PYTHON + OPENSEES", "OsdagBridge", "bridge analysis and design, in one place")}
-<rect x="-4" y="314" width="648" height="50" fill="{N800}" {PEN} stroke-width="2.5"/><path d="M60 332h70M250 338h90M450 330h80M150 350h60M380 351h50M560 347h40" stroke="{BRASS}" stroke-opacity=".5" stroke-width="2" stroke-linecap="round"/>
-{pier}<path d="M-4 224H78l20 90H-4zM644 224H562l-20 90h102z" fill="{W700}" {PEN} stroke-width="2.5"/>
-<rect x="-4" y="216" width="648" height="18" fill="{W500}" {PEN} stroke-width="2.5"/>{ribs}<rect x="-4" y="204" width="648" height="13" fill="{CREAM200}" {PEN} stroke-width="2.5"/>
-<g class="bob">{arrows}</g>
-<path class="pulse" d="M88 236Q158 292 229 236Q320 298 411 236Q482 292 552 236" fill="none" stroke="{AMBER}" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 6"/>{spans}"""
-    save("osdagbridge.svg", 640, 360, "OsdagBridge: a three-span bridge at night under load, with its bending shape.", body, LAMP)
-
-
 if __name__ == "__main__":
-    for draw in (banner, midnight, visual_ci, boardscan, miniblogs, osdag):
+    for draw in (banner, midnight, visual_ci, boardscan, miniblogs):
         draw()
