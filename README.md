@@ -13,7 +13,6 @@
 I'm a CSE student from India who cares about **how software looks and feels**, not just whether it runs. I build web apps with a designer's eye, and I'm branching into **AI/ML** and engineering tools.
 
 - 🔭 **Recently shipped:** [The Midnight Study](https://midnight-study-five.vercel.app), my portfolio, and Visual CI, a visual regression testing tool with a [live demo](https://abhishek-k-33.github.io/Visual_Regression_Testing/)
-- 🌉 **Working on:** OsdagBridge, a bridge analysis & design module for the open-source [Osdag](https://osdag.fossee.in/) project
 - 🌱 **Learning:** AI/ML, computer vision, and writing cleaner, well-tested code
 - 💬 **Ask me about:** CSS craft, UI design, chess, or why your layout breaks at 768px
 
@@ -21,7 +20,7 @@ I'm a CSE student from India who cares about **how software looks and feels**, n
 
 <table>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <a href="https://midnight-study-five.vercel.app/study"><img src="assets/midnight-study.svg" alt="The Midnight Study cover: a chessboard of projects, a bookshelf and a cat peeking over the board" width="100%"></a>
       <h4>The Midnight Study</h4>
       <p>My portfolio, drawn as a lamp-lit room you scroll through. Projects are pieces on a chessboard, and a cat called Mero keeps you company. There is a simple view too, for a quick read.</p>
@@ -32,8 +31,6 @@ I'm a CSE student from India who cares about **how software looks and feels**, n
       <br><br>
       <b><a href="https://midnight-study-five.vercel.app">Live site ↗</a></b> · <a href="https://github.com/abhishek-k-33/midnight-study">Code</a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://abhishek-k-33.github.io/Visual_Regression_Testing/"><img src="assets/visual-ci.svg" alt="Visual CI cover: an approved page next to a new one with two changes outlined" width="100%"></a>
       <h4>Visual CI · Visual Regression Testing</h4>
@@ -44,16 +41,6 @@ I'm a CSE student from India who cares about **how software looks and feels**, n
       <img src="https://img.shields.io/badge/GitHub_Actions-222?style=flat-square&logo=githubactions" alt="GitHub Actions">
       <br><br>
       <b><a href="https://abhishek-k-33.github.io/Visual_Regression_Testing/">Live demo ↗</a></b> · <a href="https://github.com/abhishek-k-33/Visual_Regression_Testing">Code</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/abhishek-k-33/OsdagBridge"><img src="assets/osdagbridge.svg" alt="OsdagBridge cover: a three-span bridge under load with its deflected shape" width="100%"></a>
-      <h4>OsdagBridge</h4>
-      <p>A unified bridge analysis &amp; design module for Osdag: IRC design codes, OpenSees solvers, CAD generation and LaTeX reports, all from one Python core that runs as desktop, web or CLI.</p>
-      <img src="https://img.shields.io/badge/Python-222?style=flat-square&logo=python" alt="Python">
-      <img src="https://img.shields.io/badge/OpenSees-222?style=flat-square" alt="OpenSees">
-      <img src="https://img.shields.io/badge/LaTeX-222?style=flat-square&logo=latex" alt="LaTeX">
-      <br><br>
-      <b><a href="https://github.com/abhishek-k-33/OsdagBridge">Code ↗</a></b>
     </td>
   </tr>
   <tr>
