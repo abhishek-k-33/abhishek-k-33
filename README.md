@@ -8,15 +8,15 @@
   <a href="https://blogsite-mini25.vercel.app"><img src="https://img.shields.io/badge/read-miniblogs-6B4A33?style=flat-square&logo=vercel&logoColor=white" alt="miniblogs"></a>
 </p>
 
-### 👋 About me
+### About me
 
 I'm a CSE student from India who cares about **how software looks and feels**, not just whether it runs. I build web apps with a designer's eye, and I'm branching into **AI/ML** and engineering tools.
 
-- 🔭 **Recently shipped:** [The Midnight Study](https://midnight-study-five.vercel.app), my portfolio, and Visual CI, a visual regression testing tool with a [live demo](https://abhishek-k-33.github.io/Visual_Regression_Testing/)
-- 🌱 **Learning:** AI/ML, computer vision, and writing cleaner, well-tested code
-- 💬 **Ask me about:** CSS craft, UI design, chess, or why your layout breaks at 768px
+- **Recently shipped:** [The Midnight Study](https://midnight-study-five.vercel.app), my portfolio, and Visual CI, a visual regression testing tool with a [live demo](https://abhishek-k-33.github.io/Visual_Regression_Testing/)
+- **Learning:** AI/ML, computer vision, and writing cleaner, well-tested code
+- **Ask me about:** CSS craft, UI design, chess, or why your layout breaks at 768px
 
-### 🛠️ Featured work
+### Featured work
 
 <table>
   <tr>
@@ -46,7 +46,7 @@ I'm a CSE student from India who cares about **how software looks and feels**, n
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/abhishek-k-33/boardscan"><img src="assets/boardscan.svg" alt="BoardScan cover: a tilted chessboard found, flattened and read into a position" width="100%"></a>
-      <h4>BoardScan ♟️</h4>
+      <h4>BoardScan</h4>
       <p>Turns a picture of a chessboard into the position (FEN) plus a Stockfish evaluation. Classical CV finds the board, a small CNN reads the pieces. Tested on computer-made boards; real photos are in progress.</p>
       <img src="https://img.shields.io/badge/Python-222?style=flat-square&logo=python" alt="Python">
       <img src="https://img.shields.io/badge/OpenCV-222?style=flat-square&logo=opencv" alt="OpenCV">
@@ -67,7 +67,7 @@ I'm a CSE student from India who cares about **how software looks and feels**, n
   </tr>
 </table>
 
-### 🧰 Toolkit
+### Toolkit
 
 <p>
   <b>Web</b><br>
@@ -82,7 +82,7 @@ I'm a CSE student from India who cares about **how software looks and feels**, n
   <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,linux,latex,figma" alt="Git, GitHub, GitHub Actions, Docker, Linux, LaTeX, Figma">
 </p>
 
-### 🐍 Contribution snake
+### Contribution snake
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abhishek-k-33/abhishek-k-33/output/snake-dark.svg">
@@ -90,16 +90,15 @@ I'm a CSE student from India who cares about **how software looks and feels**, n
   <img alt="Snake animation eating my GitHub contribution graph" src="https://raw.githubusercontent.com/abhishek-k-33/abhishek-k-33/output/snake.svg">
 </picture>
 
-### ✨ Off the keyboard
+### Off the keyboard
 
-| 🐱 | Certified cat person |
-|---|---|
-| ☕🍩 | Powered by caffeine and sweets |
-| ♟️ | Chess player ([challenge me](https://www.chess.com/member/mysticaldude)), which is why [BoardScan](https://github.com/abhishek-k-33/boardscan) exists |
-| 🎨 | Graphic design. The banner and covers on this page share the look of [my portfolio](https://midnight-study-five.vercel.app) |
-| 📚🎧 | Books and music, usually at the same time |
+- Certified cat person
+- Powered by caffeine and sweets
+- Chess player ([challenge me](https://www.chess.com/member/mysticaldude)), which is why [BoardScan](https://github.com/abhishek-k-33/boardscan) exists
+- Graphic design. The banner and covers on this page share the look of [my portfolio](https://midnight-study-five.vercel.app)
+- Books and music, usually at the same time
 
-### 📫 Let's connect
+### Let's connect
 
 <p>
   <a href="https://www.linkedin.com/in/abhishek-kushwah-538174325/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYTIuMDYyIDIuMDYyIDAgMDEtMi4wNjMtMi4wNjUgMi4wNjQgMi4wNjQgMCAxMTIuMDYzIDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4=" alt="LinkedIn"></a>
