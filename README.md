@@ -52,7 +52,7 @@ I'm a CSE student from India who cares about **how software looks and feels**, n
       <img src="https://img.shields.io/badge/OpenCV-222?style=flat-square&logo=opencv" alt="OpenCV">
       <img src="https://img.shields.io/badge/Streamlit-222?style=flat-square&logo=streamlit" alt="Streamlit">
       <br><br>
-      <b><a href="https://github.com/abhishek-k-33/boardscan">Code ↗</a></b>
+      <b><a href="https://boardscan.streamlit.app">Live demo ↗</a></b> · <a href="https://github.com/abhishek-k-33/boardscan">Code</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://blogsite-mini25.vercel.app"><img src="assets/miniblogs.svg" alt="miniblogs cover: paper birds rising from an ink bottle beside a blog post" width="100%"></a>
