@@ -47,7 +47,7 @@ I'm a CSE student from India who cares about **how software looks and feels**, n
     <td width="50%" valign="top">
       <a href="https://github.com/abhishek-k-33/boardscan"><img src="assets/boardscan.svg" alt="BoardScan cover: a tilted chessboard found, flattened and read into a position" width="100%"></a>
       <h4>BoardScan</h4>
-      <p>Turns a picture of a chessboard into the position (FEN) plus a Stockfish evaluation. Classical CV finds the board, a small CNN reads the pieces. Tested on computer-made boards; real photos are in progress.</p>
+      <p>Turns a photo or screenshot of a chessboard into the position (FEN) plus a Stockfish evaluation. Small neural networks find the board and read the pieces, and it marks the squares it isn't sure about.</p>
       <img src="https://img.shields.io/badge/Python-222?style=flat-square&logo=python" alt="Python">
       <img src="https://img.shields.io/badge/OpenCV-222?style=flat-square&logo=opencv" alt="OpenCV">
       <img src="https://img.shields.io/badge/Streamlit-222?style=flat-square&logo=streamlit" alt="Streamlit">
