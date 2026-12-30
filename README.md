@@ -12,7 +12,7 @@
 
 I'm a CSE student from India who cares about **how software looks and feels**, not just whether it runs. I build web apps with a designer's eye, and I'm branching into **AI/ML** and engineering tools.
 
-- **Recently shipped:** [The Midnight Study](https://midnight-study-five.vercel.app), my portfolio, and Visual CI, a visual regression testing tool with a [live demo](https://abhishek-k-33.github.io/Visual_Regression_Testing/)
+- **Recently shipped:** the new [miniblogs](https://blogsite-mini25.vercel.app), rebuilt in Next.js, and [BoardScan](https://boardscan.streamlit.app), which reads a chess position from a photo
 - **Learning:** AI/ML, computer vision, and writing cleaner, well-tested code
 - **Ask me about:** CSS craft, UI design, chess, or why your layout breaks at 768px
 
@@ -49,18 +49,20 @@ I'm a CSE student from India who cares about **how software looks and feels**, n
       <h4>BoardScan</h4>
       <p>Turns a photo or screenshot of a chessboard into the position (FEN) plus a Stockfish evaluation. Small neural networks find the board and read the pieces, and it marks the squares it isn't sure about.</p>
       <img src="https://img.shields.io/badge/Python-222?style=flat-square&logo=python" alt="Python">
+      <img src="https://img.shields.io/badge/PyTorch-222?style=flat-square&logo=pytorch" alt="PyTorch">
       <img src="https://img.shields.io/badge/OpenCV-222?style=flat-square&logo=opencv" alt="OpenCV">
       <img src="https://img.shields.io/badge/Streamlit-222?style=flat-square&logo=streamlit" alt="Streamlit">
       <br><br>
       <b><a href="https://boardscan.streamlit.app">Live demo ↗</a></b> · <a href="https://github.com/abhishek-k-33/boardscan">Code</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://blogsite-mini25.vercel.app"><img src="assets/miniblogs.svg" alt="miniblogs cover: paper birds rising from an ink bottle beside a blog post" width="100%"></a>
+      <a href="https://blogsite-mini25.vercel.app"><img src="assets/miniblogs.svg" alt="miniblogs cover: a short note and a longer post on paper sheets, with a black cat between them" width="100%"></a>
       <h4>miniblogs</h4>
-      <p>A blogging platform with a lofi/retro feel: full CRUD, auth, Supabase Postgres with row-level security, and a zero-flicker light/dark theme toggle.</p>
-      <img src="https://img.shields.io/badge/Node.js-222?style=flat-square&logo=nodedotjs" alt="Node.js">
-      <img src="https://img.shields.io/badge/Express-222?style=flat-square&logo=express" alt="Express">
+      <p>A small blog site for one line or a whole page, rebuilt from the ground up. Drafts save themselves, database rules decide who may do what, and the admin tab sits behind two-step login.</p>
+      <img src="https://img.shields.io/badge/Next.js-222?style=flat-square&logo=nextdotjs" alt="Next.js">
+      <img src="https://img.shields.io/badge/TypeScript-222?style=flat-square&logo=typescript" alt="TypeScript">
       <img src="https://img.shields.io/badge/Supabase-222?style=flat-square&logo=supabase" alt="Supabase">
+      <img src="https://img.shields.io/badge/Playwright-222?style=flat-square&logo=playwright&logoColor=2EAD33" alt="Playwright">
       <br><br>
       <b><a href="https://blogsite-mini25.vercel.app">Live site ↗</a></b> · <a href="https://github.com/abhishek-k-33/blog_site">Code</a>
     </td>
@@ -71,11 +73,11 @@ I'm a CSE student from India who cares about **how software looks and feels**, n
 
 <p>
   <b>Web</b><br>
-  <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,express,vercel" alt="HTML, CSS, JavaScript, Node.js, Express, Vercel">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,html,css,nodejs,express,vercel" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS, HTML, CSS, Node.js, Express, Vercel">
 </p>
 <p>
   <b>Languages &amp; data</b><br>
-  <img src="https://skillicons.dev/icons?i=python,java,c,postgres,supabase,opencv" alt="Python, Java, C, PostgreSQL, Supabase, OpenCV">
+  <img src="https://skillicons.dev/icons?i=python,pytorch,opencv,java,c,postgres,supabase" alt="Python, PyTorch, OpenCV, Java, C, PostgreSQL, Supabase">
 </p>
 <p>
   <b>Tools &amp; design</b><br>
