@@ -234,24 +234,23 @@ def boardscan():
     save("boardscan.svg", 640, 360, "BoardScan: a tilted chessboard is found, flattened and read into a position.", body, LAMP)
 
 
-def bird(x, y, s, cls, flip=1):
-    return (f'<g transform="translate({x} {y}) scale({s * flip} {s})"><g class="fly {cls}" {PEN} stroke-width="1.8"><path d="M0 0L-30 -10L-10 8Z" fill="{CREAM200}"/><path d="M0 0L-8 -30L-18 -4Z" fill="{CREAM50}"/>'
-            f'<path d="M-10 8L14 -8L4 12Z" fill="{CREAM}"/><path d="M14 -8L26 -6L11 -1Z" fill="{AMBER}"/></g></g>')
+def sheet(x, y, w, h, fill, fold):
+    """A sheet of paper with a folded corner, as on the miniblogs site."""
+    return (f'<path d="M{x + 5} {y + 7}h{w}v{h}h-{w}z" fill="{N950}" opacity=".45"/><path d="M{x} {y}h{w}v{h - 26}l-26 26h-{w - 26}z" fill="{fill}" {PEN} stroke-width="2.5"/>'
+            f'<path d="M{x + w} {y + h - 26}l-25 1-1 25z" fill="{fold}" {PEN} stroke-width="2.5"/>')
 
 
 def miniblogs():
-    post = "".join(f'<path d="M372 {238 + i * 14}h{w}" stroke="{CREAM300}" stroke-width="5" stroke-linecap="round"/>' for i, w in enumerate((186, 170, 180, 120)))
-    body = f"""{glow(230, 230, 380, 260, .9)}{heading("WEB APP  ·  NODE.JS + SUPABASE", "miniblogs", "a cozy, retro place to write")}
+    lines = "".join(f'<path d="M366 {216 + i * 15}h{w}" stroke="{CREAM300}" stroke-width="5" stroke-linecap="round"/>' for i, w in enumerate((192, 176, 186, 120)))
+    body = f"""{glow(230, 230, 380, 260, .9)}{heading("WEB APP  ·  NEXT.JS + SUPABASE", "miniblogs", "write one line, or a whole page")}
 {desk(640, 306, 360)}
-<path d="M168 262C120 226 236 214 196 176S300 164 296 134S346 98 402 92" fill="none" stroke="{COPPER}" stroke-width="13" stroke-linecap="round" opacity=".35"/><path d="M168 262C120 226 236 214 196 176S300 164 296 134S346 98 402 92" fill="none" stroke="{AMBER}" stroke-width="4" stroke-linecap="round"/>
-<path d="M106 330q-2-46 28-52v-14h66v14q30 6 28 52z" transform="translate(-9 5)" fill="{N950}" opacity=".45"/>
-<path d="M108 330q-2-46 28-52v-16h64v16q30 6 28 52z" fill="{N700}" {PEN} stroke-width="3"/><path d="M115 326q0-26 14-34h78q14 8 14 34z" fill="{N950}"/><rect x="130" y="254" width="76" height="12" rx="4" fill="{COPPER}" {PEN} stroke-width="2.5"/>
-<path d="M218 290q8 14 7 34" fill="none" stroke="{BRASS}" stroke-width="2" stroke-linecap="round"/><rect x="142" y="298" width="52" height="20" rx="3" fill="{CREAM}" {PEN} stroke-width="1.5"/>{text("ink", 168, 312, 13, "hand", INK, 0, "middle")}
-{bird(250, 232, .8, "")}{bird(322, 196, .8, "b")}{bird(440, 100, 1.1, "c")}{bird(530, 72, .8, "")}
-<g transform="rotate(2 466 240)"><rect x="340" y="152" width="250" height="180" rx="4" fill="{N950}" opacity=".45"/><rect x="348" y="144" width="250" height="180" rx="4" fill="{CREAM50}" {PEN} stroke-width="2.5"/>
-{text("TODAY  ·  2 MIN READ", 370, 172, 10, "mono", INK400, .08)}{text("Notes from a", 369, 198, 22, "serif", INK, -.01)}{text("quiet evening", 369, 222, 22, "italic", INK, -.01)}{post}
-<rect x="370" y="294" width="66" height="19" rx="9.5" fill="{AMBER}" {PEN} stroke-width="1.8"/>{text("publish", 403, 307, 11, "sans", INK, 0, "middle")}<rect class="caret" x="496" y="273" width="2.5" height="14" fill="{COPPER}"/></g>"""
-    save("miniblogs.svg", 640, 360, "miniblogs: paper birds rise from an ink bottle beside a blog post.", body, LAMP)
+<g transform="rotate(2 466 220)">{sheet(342, 126, 250, 188, CREAM50, CREAM200)}
+{text("TODAY  ·  2 MIN READ", 365, 156, 10, "mono", INK400, .08)}{text("A quiet evening", 364, 188, 24, "serif", INK, -.01)}{lines}
+<rect class="caret" x="494" y="253" width="2.5" height="14" fill="{COPPER}"/></g>
+<g transform="rotate(-3 140 215)">{sheet(44, 160, 176, 108, AMBER, CREAM200)}
+{text("It rained", 64, 202, 25, "hand", INK)}{text("at last.", 64, 234, 25, "hand", INK)}</g>
+<image class="breathe" href="{mero("sit")}" x="214" y="162" width="134" height="160"/>"""
+    save("miniblogs.svg", 640, 360, "miniblogs: a short note and a longer post on paper sheets, with Mero the black cat sitting between them.", body, LAMP)
 
 
 if __name__ == "__main__":
